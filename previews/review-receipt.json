@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      1.0,
+      1.6200000047683716,
+      2.059999942779541
+    ],
+    "bounds_min": [
+      -1.0,
+      0.009999999776482582,
+      -5.380000114440918
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 11.106051445007324,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.8149999976158142,
+      -1.6600000858306885
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 11.106051445007324,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 2016,
+    "vertex_count": 1082,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 58688,
+    "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit.10d",
+    "sha256": "6b133719f977578c215dc5d003466036163cb4adc42f2f342e8397230885fc4c"
+  },
+  "textures": {
+    "asset_key": "outputs/starman-roadster-exhibit.10d",
+    "hmc_sha256": "25b722a02165f5defe7ef04eb3f99ad6a737b349ca38d5fafbb38acbc5c5e4f0",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 237616,
+      "camera_distance_applied": 11.106051445007324,
+      "camera_distance_requested": 11.106051445007324,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.8149999976158142,
+        -1.6600000858306885
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "9da3fcce5618950f004fb385813053cd32e827bca69e8b05c2ac13645d4e4349",
+      "width": 2048
+    },
+    {
+      "bytes": 192366,
+      "camera_distance_applied": 11.106051445007324,
+      "camera_distance_requested": 11.106051445007324,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.8149999976158142,
+        -1.6600000858306885
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "98e39040f22e812ed9bd991dd82d54455533a1e37359af2531c9d85e0a4b4d9f",
+      "width": 2048
+    },
+    {
+      "bytes": 174259,
+      "camera_distance_applied": 11.106051445007324,
+      "camera_distance_requested": 11.106051445007324,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.8149999976158142,
+        -1.6600000858306885
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "969304a97356cba62108e3490dca2caabe4d62929b7c085609ba4f2b960fca0e",
+      "width": 2048
+    }
+  ]
+}

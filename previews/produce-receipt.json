@@ -1,0 +1,231 @@
+{
+  "binary": {
+    "binary_drift_detected": true,
+    "cargo_pkg_version": "0.1.0",
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "current_exe": "C:\\github\\synth\\target-prod\\debug\\synth-mcp.exe",
+    "current_exe_sha256": "ef7e792b099b4e3a827d6e839bda9e27cbc5ceaf34ed0e2645d379c9cde0d048",
+    "drift_advice": "synth.exe and synth-mcp.exe SHA-256 digests differ; copy synth.exe over synth-mcp.exe and reload MCP.",
+    "enabled_features": [
+      "holographic-10d-v2",
+      "cc-by-nc-nd-4.0",
+      "preview",
+      "native-ui"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "product": "Webizen AI Synth",
+    "release_version": "0.0.41.20",
+    "schema": "synth.build-identity/v1",
+    "sha256": "ef7e792b099b4e3a827d6e839bda9e27cbc5ceaf34ed0e2645d379c9cde0d048",
+    "sibling_synth_exe_sha256": "8f482ddbda9bf10644d927b88e6f6a25159f6f4ace2f8bcd087a06382a177e04",
+    "sibling_synth_mcp_exe_sha256": "ef7e792b099b4e3a827d6e839bda9e27cbc5ceaf34ed0e2645d379c9cde0d048"
+  },
+  "catalog": {
+    "count": 400,
+    "sha256": "3bc14a8c49644a32a42aee02160de5ed55e771ab25f07273a2adc61d997ec29b"
+  },
+  "execution_host": "synth.production",
+  "gpu_runtime_profile": {
+    "cuda_runtime": {
+      "active_inference_mode": "portable",
+      "compiled_with_cuda": true,
+      "coopmat_available": true,
+      "cuda_path": "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5",
+      "driver_available": true,
+      "forge_cuda_ready": true,
+      "rt_cores_available": true
+    },
+    "enumerated_adapters": [
+      {
+        "backend": "vulkan",
+        "device_id": "0x2d58",
+        "device_type": "DiscreteGpu",
+        "driver": "NVIDIA",
+        "index": 0,
+        "is_discrete": true,
+        "is_integrated": false,
+        "name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "role": "primary-discrete",
+        "vendor_id": "0x10de"
+      },
+      {
+        "backend": "vulkan",
+        "device_id": "0xa788",
+        "device_type": "IntegratedGpu",
+        "driver": "Intel Corporation",
+        "index": 1,
+        "is_discrete": false,
+        "is_integrated": true,
+        "name": "Intel(R) RaptorLake-S Mobile Graphics Controller",
+        "role": "secondary",
+        "vendor_id": "0x8086"
+      }
+    ],
+    "execution_tier": "local-native-gpu-standalone",
+    "gpu_selection_config": {
+      "adapter_name_filter": null,
+      "backend": "vulkan",
+      "preference": "discrete-only",
+      "reject_igpu": true,
+      "schema": "synth.gpu-selection-config/v1"
+    },
+    "holographic_10d_pipeline": {
+      "klod_tiers_supported": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "max_raymarch_steps": 32,
+      "proxy_lens_triangles": 12
+    },
+    "schema": "synth.runtime-gpu-profile/v1",
+    "selected_gpu_backend": "vulkan",
+    "supported_backends": [
+      "vulkan",
+      "cuda",
+      "dx12",
+      "metal",
+      "gl",
+      "webgpu-wasm",
+      "webgl2-wasm",
+      "cpu"
+    ],
+    "supported_preferences": [
+      "discrete-only",
+      "discrete",
+      "integrated",
+      "name:<adapter>"
+    ],
+    "webizen_desktop_probe": {
+      "delegation_active": false,
+      "port_4242_ws_online": false,
+      "port_8080_http_online": false
+    }
+  },
+  "handle_lifetime": "one source evaluation; only encoded resources in this receipt are durable",
+  "hmc": {
+    "bytes": 4845659,
+    "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02.hmc",
+    "sha256": "25b722a02165f5defe7ef04eb3f99ad6a737b349ca38d5fafbb38acbc5c5e4f0"
+  },
+  "inputs": [],
+  "limits": {
+    "accounting_scope": "per-revision logical component allowances; overlapping candidates and clones are not a process-peak or allocator bound",
+    "asset_work_units": 2000000000,
+    "combined_logical_budget_bytes": 2191523840,
+    "effective_asset_work_units": 1999895064,
+    "effective_host_bytes": 2144125696,
+    "evaluation_steps": 104936,
+    "evaluation_workspace_bytes": 44040192,
+    "package_bytes": 2415919104,
+    "resource_bytes": 134217728,
+    "source_available_bytes": 16777216,
+    "source_bytes": 26234,
+    "source_reservation_bytes": 3357952,
+    "source_reservation_kind": "conservative logical estimate, not an allocator bound",
+    "source_work_units": 104936,
+    "standalone_wire_bytes": 4194304,
+    "total_resource_bytes": 2147483648
+  },
+  "native_reviews": [
+    "C:\\github\\poiesis\\starman-roadster-exhibit\\previews\\review-receipt.json"
+  ],
+  "presentation_path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02.html",
+  "producer": {
+    "id": "files",
+    "version": "2"
+  },
+  "quality_profile": "production16",
+  "requested_reviews": [
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02-review-0",
+      "resource": "starman-roadster-exhibit.10d",
+      "status": "pending"
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 99887,
+      "key": "blueprint.svg",
+      "kind": "svg",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\blueprint.svg",
+      "sha256": "ed359e37a871ab449ec0f20e951caaf835495a38b0d7817475b1eec76e74284b"
+    },
+    {
+      "bytes": 4005,
+      "key": "spectral-slice.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\spectral-slice.png",
+      "sha256": "63d1e368d1e673a50fcb47e47d1146ad1e6aee15ed05488a245a550ff5d9df09"
+    },
+    {
+      "bytes": 4205120,
+      "key": "starman-roadster-exhibit-field.emf",
+      "kind": "emf",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit-field.emf",
+      "sha256": "8898a7b50ece4af41d5c00efa42cd9b55a0fa18f0807191d59989ca571e70e4e"
+    },
+    {
+      "bytes": 277440,
+      "key": "starman-roadster-exhibit-pbr.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit-pbr.10d",
+      "sha256": "845d9c5685a915d4d49c0af5772b1dcf9b957e5b915b1645f0bf2656ff43700a"
+    },
+    {
+      "bytes": 58688,
+      "key": "starman-roadster-exhibit.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit.10d",
+      "sha256": "6b133719f977578c215dc5d003466036163cb4adc42f2f342e8397230885fc4c"
+    },
+    {
+      "bytes": 35748,
+      "key": "surface-albedo.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-albedo.png",
+      "sha256": "6a159dd152dd06a2693b0e6af27a55018d6fcc8c759dd6297dc2237d2a0f1866"
+    },
+    {
+      "bytes": 35866,
+      "key": "surface-normal.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-normal.png",
+      "sha256": "7371fca700f2f5c226c1bb36350afe951426a830a415488339a6baf7f9322313"
+    },
+    {
+      "bytes": 15641,
+      "key": "surface-orm.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-orm.png",
+      "sha256": "71fdfbda952b66e8a1426acf247107433203bd1f2eea57c2a5783b6a73b6d129"
+    },
+    {
+      "bytes": 32903,
+      "key": "turnaround.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\turnaround.png",
+      "sha256": "5704ec0d43fe8394fd31abba81103492eafeecc297226d977c13e65a494a5b60"
+    }
+  ],
+  "overall_technical_status": "pass",
+  "review_status": "pass",
+  "schema": "synth.production-receipt/v1",
+  "session_slot": {
+    "agent_id": "SPACE-02",
+    "created_at_epoch_s": 1796211671,
+    "last_active_epoch_s": 1796211671,
+    "lease_expires_epoch_s": 1796211851,
+    "pid": 46728,
+    "project_root": null,
+    "quality_profile": "production16",
+    "reserved_ram_mib": 2048,
+    "reserved_vram_mib": 512,
+    "session_id": "sess-46728-1796211671",
+    "status": "active"
+  },
+  "source_sha256": "15b125b6d730916d30e56c09062e5c287a42797ac64ab70159c89bab88a3aee5",
+  "strict_replay_verified": true,
+  "visual_acceptance": "native-review-copied; cherry-red convertible + generic IVA dummy + stage remnant at roadster scale; human art densify later-track"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "starman-roadster-exhibit",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
+  "entry_source": "source/starman-roadster-exhibit.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

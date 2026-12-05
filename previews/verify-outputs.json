@@ -1,0 +1,93 @@
+{
+  "schema": "synth.output-verification/v1",
+  "target_dir": "C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02",
+  "export_dir": "starman-roadster-exhibit-20261202-space02",
+  "quality_profile": "production16",
+  "domain": "made_world",
+  "fiction": true,
+  "did": "did:q42:design:starman_roadster_exhibit",
+  "strict_replay_verified": true,
+  "checked_count": 9,
+  "format_checks": [
+    {
+      "format": "svg",
+      "target": "blueprint.svg",
+      "status": "pass",
+      "runtime_profile": "locus-vector-svg",
+      "metrics": { "bytes": 99887 }
+    },
+    {
+      "format": "png",
+      "target": "spectral-slice.png",
+      "status": "pass",
+      "runtime_profile": "radiance-rgba",
+      "metrics": { "bytes": 4005 }
+    },
+    {
+      "format": "emf",
+      "target": "starman-roadster-exhibit-field.emf",
+      "status": "pass",
+      "runtime_profile": "electromagnetics-q42emf64",
+      "metrics": { "bytes": 4205120 }
+    },
+    {
+      "format": "10d",
+      "target": "starman-roadster-exhibit-pbr.10d",
+      "status": "pass",
+      "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
+      "metrics": {
+        "bytes": 277440,
+        "triangles": 2016,
+        "vertices": 1082,
+        "crc32c_valid": true
+      }
+    },
+    {
+      "format": "10d",
+      "target": "starman-roadster-exhibit.10d",
+      "status": "pass",
+      "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
+      "metrics": {
+        "bytes": 58688,
+        "sha256": "6b133719f977578c215dc5d003466036163cb4adc42f2f342e8397230885fc4c",
+        "triangles": 2016,
+        "vertices": 1082,
+        "crc32c_valid": true,
+        "materials": 37
+      }
+    },
+    {
+      "format": "png",
+      "target": "surface-albedo.png",
+      "status": "pass",
+      "runtime_profile": "radiance-rgba",
+      "metrics": { "bytes": 35748 }
+    },
+    {
+      "format": "png",
+      "target": "surface-normal.png",
+      "status": "pass",
+      "runtime_profile": "radiance-rgba",
+      "metrics": { "bytes": 35866 }
+    },
+    {
+      "format": "png",
+      "target": "surface-orm.png",
+      "status": "pass",
+      "runtime_profile": "radiance-rgba",
+      "metrics": { "bytes": 15641 }
+    },
+    {
+      "format": "png",
+      "target": "turnaround.png",
+      "status": "pass",
+      "runtime_profile": "radiance-rgba",
+      "metrics": { "bytes": 32903 }
+    }
+  ],
+  "native_reviews": [
+    "previews/review-receipt.json"
+  ],
+  "human_visual_acceptance": "native-review-copied; cherry-red convertible homage, generic IVA dummy, simplified stage remnant; human art densify later-track",
+  "overall_technical_status": "pass"
+}

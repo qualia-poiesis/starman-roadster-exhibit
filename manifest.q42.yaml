@@ -1,0 +1,34 @@
+@context:
+  qualia: "https://qualiadb.org/ontology#"
+  poiesis: "https://qualia.poiesis.org/ontology#"
+  dcterms: "http://purl.org/dc/terms/"
+schema: "yaml-ld-q42/v2"
+"@id": "https://qualia.poiesis.org/entities/starman-roadster-exhibit"
+"@type": "poiesis:EngineeredArtefactTwin"
+domain: "made_world"
+fiction: true
+export_ai_tools: true
+dcterms:title: "Starman Roadster Exhibit"
+dcterms:creator: "Timothy Charles Holborn"
+dcterms:license: "CC-BY-NC-ND-4.0"
+human_rights_governance:
+  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+computational_strata:
+  L0: "structural_foundation_grade_and_material_continuum_m64"
+  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
+  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
+  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
+  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
+  L5: "community_grounds_circular_resource_and_socket_ecology"
+  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+artifacts:
+  hmc: "dist/starman-roadster-exhibit.hmc"
+  primary_10d: "dist/starman-roadster-exhibit-pbr.10d"
+  lods:
+    - "dist/lods/lod0.10d"
+    - "dist/lods/lod1.10d"
+    - "dist/lods/lod2.10d"
+  gtop_q42: "dist/starman-roadster-exhibit-gtop.q42"
+  index_q42: "dist/index.q42"
+  artefact_q42: "dist/artefact.q42"

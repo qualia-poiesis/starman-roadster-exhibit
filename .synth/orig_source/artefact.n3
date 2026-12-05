@@ -1,0 +1,76 @@
+# Starman Roadster exhibit — heliocentric made-world homage (convertible, IVA dummy, stage remnant).
+# Work-Packet: SPACE-02
+# Protecting the moral and material interests of the author (UDHR Article 27(2) / ICESCR Article 15(1)(c)).
+# Origin remains approximate until SPACE-05 packs Horizons for JPL -143205.
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix made: <urn:qualia:made:> .
+@prefix q42:  <urn:qualia:ontology:> .
+@prefix ocs:  <https://webizen.au/ontology/ocs#> .
+@prefix design: <urn:qualia:design:starman-roadster-exhibit:> .
+@prefix part: <urn:qualia:design:starman-roadster-exhibit:part:> .
+
+design:rev1 a made:Artefact , made:HistoricalExhibit , dcat:Dataset ;
+    rdfs:label "Starman Roadster exhibit"@en ;
+    dct:title "Starman Roadster exhibit — cherry-red convertible homage, generic IVA dummy, simplified second-stage remnant"@en ;
+    dct:identifier <urn:qualia:design:starman-roadster-exhibit:rev1> , <did:q42:design:starman_roadster_exhibit> ;
+    odrl:hasPolicy "PermissiveCommons" ;
+    q42:inalienableMoralRights "true"^^xsd:boolean ;
+    q42:embodimentFormat "holographic-10d-v2" ;
+    q42:fiction "true"^^xsd:boolean ;
+    q42:domain "made_world" ;
+    made:lengthM "3.95"^^xsd:decimal ;
+    made:widthM "1.84"^^xsd:decimal ;
+    made:heightM "1.32"^^xsd:decimal ;
+    made:curbMassKg "1235.0"^^xsd:decimal ;
+    made:exhibitSpanM "7.38"^^xsd:decimal ;
+    ocs:depicts <did:q42:cosmos:starman-roadster> ;
+    ocs:parentFrame <did:q42:cosmos:sun> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "-143205" ;
+    ocs:epochTdb "2026-11-16T00:00:00Z" ;
+    ocs:originApproximate "true"^^xsd:boolean ;
+    ocs:playableCraft "false"^^xsd:boolean ;
+    dct:description "Fiction made-world visitable exhibit. Cherry-red convertible homage at roadster scale (~4 m), generic IVA mannequin (not a likeness), simplified second-stage remnant. Parent is did:q42:cosmos:sun. JPL Horizons -143205. Origin remains originApproximate until SPACE-05 packs Horizons. Playable cabin is did:q42:design:ocs_star_taxi, not this mesh." ;
+    prov:wasDerivedFrom <https://ssd.jpl.nasa.gov/horizons/> ;
+    made:hasComponent part:body-lower , part:hood-deck , part:rear-deck , part:cockpit-tub , part:windshield , part:iva-dummy , part:stage-remnant .
+
+part:body-lower a made:BodyShell , made:Component ;
+    rdfs:label "Cherry-red convertible lower body"@en ;
+    made:jointKind "fixed" .
+
+part:hood-deck a made:EngineHood , made:Component ;
+    rdfs:label "Forward hood deck"@en ;
+    made:jointKind "fixed" .
+
+part:rear-deck a made:RearDeck , made:Component ;
+    rdfs:label "Aft deck behind the open cockpit"@en ;
+    made:jointKind "fixed" .
+
+part:cockpit-tub a made:CockpitTub , made:Component ;
+    rdfs:label "Open cockpit tub"@en ;
+    made:jointKind "fixed" .
+
+part:windshield a made:Windshield , made:Component ;
+    rdfs:label "Raked windshield"@en ;
+    made:jointKind "fixed" .
+
+part:iva-dummy a made:IvaDummy , made:Component ;
+    rdfs:label "Generic IVA dummy mannequin (helmet and suit blocks; not a likeness)"@en ;
+    made:jointKind "fixed" ;
+    made:likeness "false"^^xsd:boolean .
+
+part:stage-remnant a made:StageRemnant , made:Component ;
+    rdfs:label "Simplified second-stage remnant and payload adapter"@en ;
+    made:jointKind "fixed" .
+
+design:OriginApproximateUntilHorizonsPack a q42:N3LogicRule ;
+    q42:antecedent "design:rev1 ocs:originApproximate true" ;
+    q42:consequent "design:rev1 ocs:awaitingHorizonsPack SPACE-05" .

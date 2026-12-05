@@ -1,0 +1,25 @@
+// starman-roadster-exhibit — Runtime Mechanism Actuation, Socket Binding & Observation Summary
+export fn on_spawn(ctx) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
+        domain: "made_world",
+        grounded_datum_y_m: 0.0,
+        mechanism_state: "stowed_nominal",
+        active_socket_bindings: 0
+    };
+}
+
+export fn on_tick(state, env) {
+    let load_factor = if env.thermal_load_kw != () { env.thermal_load_kw * 0.02 } else { 0.0 };
+    return {
+        morph_operational_deployment: if env.deployed == true { 1.0 } else { 0.0 },
+        morph_thermal_and_service_load: load_factor
+    };
+}
+
+export fn summarize_observation(state, env) {
+    return {
+        summary: "starman-roadster-exhibit: engineered made_world twin nominal; SKL2 mechanism + GTOP ports ready",
+        available_actions: ["mechanism_actuate", "service_hatch_inspect", "telemetry_heartbeat"]
+    };
+}
