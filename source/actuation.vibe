@@ -1,25 +1,69 @@
-// starman-roadster-exhibit — Runtime Mechanism Actuation, Socket Binding & Observation Summary
-export fn on_spawn(ctx) {
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// starman-roadster-exhibit runtime actuation (made_world / prop_structure)
+// Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
     return {
         entity_iri: "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
         domain: "made_world",
-        grounded_datum_y_m: 0.0,
-        mechanism_state: "stowed_nominal",
-        active_socket_bindings: 0
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "rest_alert",
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
     };
 }
 
-export fn on_tick(state, env) {
-    let load_factor = if env.thermal_load_kw != () { env.thermal_load_kw * 0.02 } else { 0.0 };
+pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
+    let two_pi = 6.283185307179586;
+    let breath = 0.5 + 0.5 * math.sin(two_pi * 0.35 * time_s);
+    let sway = 0.04 * clamp(wind_ms, 0.0, 18.0) * math.sin(two_pi * 0.25 * time_s);
+    let gait = clamp(speed_ms / 1.5, 0.0, 1.0);
     return {
-        morph_operational_deployment: if env.deployed == true { 1.0 } else { 0.0 },
-        morph_thermal_and_service_load: load_factor
+        morph_respiratory_or_service: breath,
+        morph_wind_or_suspension: sway,
+        clip_weight_rest: 1.0 - gait,
+        clip_weight_active: gait
     };
 }
 
-export fn summarize_observation(state, env) {
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let proximity = if distance_m < 28.0 { 1.0 } else { 0.0 };
     return {
-        summary: "starman-roadster-exhibit: engineered made_world twin nominal; SKL2 mechanism + GTOP ports ready",
-        available_actions: ["mechanism_actuate", "service_hatch_inspect", "telemetry_heartbeat"]
+        trigger_id: trigger_id,
+        proximity_wake: proximity,
+        yield_or_open: proximity,
+        non_violent: true
     };
 }
+
+pure fn on_macro(macro_id: f64, season_01: f64) {
+    return {
+        macro_id: macro_id,
+        season_01: clamp(season_01, 0.0, 1.0),
+        phenology_or_epoch_blend: clamp(season_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(satiety_or_load_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
+        asset_class: "prop_structure",
+        load_01: clamp(satiety_or_load_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "starman-roadster-exhibit nominal; SKL2 rig, EONT triggers, and GTOP sockets addressable"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2024.0);
+let sample_tick = on_tick(0.4, 1.2, 2.0);
+let sample_trigger = on_trigger(1.0, 12.0);
+let sample_macro = on_macro(1.0, 0.5);
+let sample_summary = summarize_observation(0.7, 1.0);

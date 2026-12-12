@@ -1,0 +1,208 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
+  "slug": "starman-roadster-exhibit",
+  "title": "Starman Roadster Exhibit",
+  "source_repo": "poiesis",
+  "asset_class": "prop_structure",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -1.0,
+      0.0,
+      -5.38
+    ],
+    "aabb_max_m": [
+      1.0,
+      1.63,
+      2.06
+    ],
+    "bounding_sphere_m": 1.5,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": true
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/starman-roadster-exhibit-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/starman-roadster-exhibit.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "box",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": "dist/lods/lod2.10d",
+      "not_applicable_reason": null,
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/starman-roadster-exhibit-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "static",
+      "mass_kg": 120.0,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_prop_structure",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 3,
+      "root_joint_index": 0
+    },
+    "ik_targets": [],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "rest_alert",
+      "clips": {
+        "rest_alert": {
+          "duration_s": 4.0,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "active": {
+          "duration_s": 1.2,
+          "looping": true,
+          "stride_m": 0.6
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trig_proximity_wake",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "proximity_alert"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "poiesis:EnterablePortal",
+        "max_concurrent": 4,
+        "preconditions": []
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/starman-roadster-exhibit-albedo.png",
+      "normal": "dist/starman-roadster-exhibit-normal.png",
+      "orm": "dist/starman-roadster-exhibit-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.primary",
+          "entry": "dist/starman-roadster-exhibit-cue.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/starman-roadster-exhibit-field.emf",
+      "m64_entry": "dist/starman-roadster-exhibit-material.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/artefact.q42"
+    }
+  },
+  "entity_iri": "https://qualia.poiesis.org/entities/starman-roadster-exhibit"
+}

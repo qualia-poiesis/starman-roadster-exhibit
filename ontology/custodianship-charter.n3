@@ -1,0 +1,48 @@
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+@prefix spc: <https://ecopunk.org/ontology/permissive-commons#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+# Starman Roadster Exhibit — 4-profile Custodianship Charter
+# REQ-CIVICS-001: "civic" names a public institution of government.
+# "civics" names people-led practice. A model may depict either; the active
+# profile says which one applies. No profile places one person above another.
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit> a charter:CustodialArtefact ;
+    dct:title "Starman Roadster Exhibit" ;
+    charter:hasProfile <https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-natural-person> ,
+        <https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-community-steward> ,
+        <https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-public-institution> ,
+        <https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-permissive-commons> ;
+    charter:requirement <https://qualia.poiesis.org/req/REQ-CIVICS-001> ;
+    charter:epochValidFrom 2013 ;
+    charter:epochValidTo 2026 .
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-natural-person> a charter:CustodianshipProfile ;
+    charter:profileIndex 1 ;
+    charter:holderClass charter:NaturalPerson ;
+    charter:protects charter:HumanDignity, charter:HumanAgency, charter:MoralRights, charter:Selfhood ;
+    charter:legalBasis "UDHR Article 27(2); ICESCR Article 15(1)(c)" ;
+    charter:note "Natural persons keep moral rights. This profile does not mint a personal identifier." .
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-community-steward> a charter:CustodianshipProfile ;
+    charter:profileIndex 2 ;
+    charter:holderClass charter:CommunitySteward ;
+    charter:protects charter:Custodianship, spc:PermissiveCommons ;
+    charter:note "Showground trusts, campus communities, and local associations may steward this model." .
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-public-institution> a charter:CustodianshipProfile ;
+    charter:profileIndex 3 ;
+    charter:holderClass charter:PublicInstitution ;
+    charter:civicVersusCivics "REQ-CIVICS-001" ;
+    charter:note "Government civic buildings stay distinct from people-led civics. Name the active reading in the story capsule." .
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit#profile-permissive-commons> a charter:CustodianshipProfile ;
+    charter:profileIndex 4 ;
+    charter:holderClass spc:PermissiveCommons ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    charter:note "Public reuse under the Permissive Commons and CC BY-NC-ND 4.0. No residential coordinates." .
+
+# DOM-AX-1: manufactured models expose sockets. They do not bake organisms.
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/starman-roadster-exhibit#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/starman-roadster-exhibit#socket-stocking-aref> .

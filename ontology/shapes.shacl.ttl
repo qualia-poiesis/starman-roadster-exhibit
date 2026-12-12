@@ -1,0 +1,7 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit#ArtefactShape> a sh:NodeShape ;
+    sh:targetNode <https://qualia.poiesis.org/entities/starman-roadster-exhibit> ;
+    sh:property [ sh:path poiesis:hasPlantingSocket ; sh:minCount 1 ] ;
+    sh:property [ sh:path poiesis:hasStockingSocket ; sh:minCount 1 ] .

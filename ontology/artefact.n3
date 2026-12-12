@@ -79,3 +79,5 @@ design:OriginApproximateUntilHorizonsPack a q42:N3LogicRule ;
 <https://qualia.poiesis.org/entities/starman-roadster-exhibit> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/starman-roadster-exhibit> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/starman-roadster-exhibit#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/starman-roadster-exhibit#socket-stocking-aref> .
