@@ -1,8 +1,8 @@
 {
-  "slug": "starman-roadster-exhibit",
+  "slug": "orbital-roadster-exhibit",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\starman-roadster-exhibit",
-  "target_github_repo": "https://github.com/qualia-poiesis/starman-roadster-exhibit",
+  "local_path": "<workspace>\poiesis\\orbital-roadster-exhibit",
+  "target_github_repo": "https://github.com/qualia-poiesis/orbital-roadster-exhibit",
   "family_id": "cosmic_orbital_m0",
   "batch_wave": "Wave 7 — M0 Cosmic, Space-Weather & Orbital Manifolds",
   "involves_human_beings": true,
@@ -24,7 +24,7 @@
     "hmc_count": 1,
     "hmc_details": [
       {
-        "file": "starman-roadster-exhibit.hmc",
+        "file": "orbital-roadster-exhibit.hmc",
         "bytes": 8481988,
         "mib": 8.09,
         "exceeds_cf_25mib": false,
@@ -39,7 +39,7 @@
     "d10_top_count": 2,
     "d10_details": [
       {
-        "file": "starman-roadster-exhibit-pbr.10d",
+        "file": "orbital-roadster-exhibit-pbr.10d",
         "bytes": 741440,
         "valid_magic": true,
         "header_version": 2,
@@ -114,7 +114,7 @@
         ]
       },
       {
-        "file": "starman-roadster-exhibit.10d",
+        "file": "orbital-roadster-exhibit.10d",
         "bytes": 741440,
         "valid_magic": true,
         "header_version": 2,
@@ -193,7 +193,7 @@
     "q42_files": [
       "artefact.q42",
       "index.q42",
-      "starman-roadster-exhibit-gtop.q42"
+      "orbital-roadster-exhibit-gtop.q42"
     ],
     "m64_count": 1,
     "emf_count": 1,
@@ -203,7 +203,7 @@
     "synth_verify_outputs_status": "fail"
   },
   "vibe_metrics": {
-    "primary_vibe": "starman-roadster-exhibit.vibe",
+    "primary_vibe": "orbital-roadster-exhibit.vibe",
     "bytes": 61713,
     "invoke_count": 64,
     "distinct_morphisms": [
@@ -357,7 +357,7 @@
     "**[Author SHACL Shapes (`shapes.shacl.ttl`)]** Add closed-world SHACL validation shapes (`ontology/shapes.shacl.ttl`) enforcing QUDT bounds, BOM/organ completeness, and deontic constraints.",
     "**[QUDT Physical Quantities]** Annotate mass, dimensions, density, modulus, power, and flow rates with `http://qudt.org/schema/qudt/` units.",
     "**[Human-Being Ontology Grounding (`involvesHumanBeings: true`)]** Bind operator/occupant/steward affordances and safety/ergonomic clearances to `qualiaDB/core-ontologies/selfhood.n3`, `agency.n3`, and `qualia-agency.shacl.ttl`.",
-    "**[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/starman-roadster-exhibit.git`, and push single clean post-upgrade commit."
+    "**[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/orbital-roadster-exhibit.git`, and push single clean post-upgrade commit."
   ],
   "desirable_updates": [
     "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",

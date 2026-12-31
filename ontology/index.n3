@@ -1,24 +1,18 @@
-@prefix qualia: <https://qualiadb.org/ontology#> .
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/starman-roadster-exhibit>
-    a poiesis:EngineeredArtefactTwin ;
-    dcterms:title "Starman Roadster Exhibit" ;
-    dcterms:creator "Timothy Charles Holborn" ;
-    dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-    qualia:humanRightsBasis "UDHR Article 27(2) and ICESCR Article 15(1)(c) — moral and material interests of the natural-person author under Permissive Commons" ;
-    qualia:domain "made_world" ;
-    qualia:hasHolographic10dv2 true ;
-    qualia:hasSkl2Rig true ;
-    qualia:hasMrp1MorphTargets true ;
-    qualia:hasEontAffordances true ;
-    qualia:hasGtopBoundaryGraph <https://qualia.poiesis.org/entities/starman-roadster-exhibit#gtop> ;
-    qualia:stratumL0 "structural_foundation_grade_and_material_continuum_m64" ;
-    qualia:stratumL1 "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports" ;
-    qualia:stratumL2 "thermal_fluid_bus_and_service_wear_morph_dynamics" ;
-    qualia:stratumL3 "alloy_timber_ceramic_polymer_surface_chemistry" ;
-    qualia:stratumL4 "biocompatible_sanitation_food_and_water_stewardship_hygiene" ;
-    qualia:stratumL5 "community_grounds_circular_resource_and_socket_ecology" ;
-    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling" .
+<https://ns.civics.au/entities/orbital-roadster-exhibit> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Orbital Roadster Museum Exhibit" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "exhibit" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "museum_plinth_floor_datum_m64" ;
+    qualia:stratumL1 "static_rigid_adapter_plinth_and_roadster" ;
+    qualia:stratumL2 "structural_load_path_and_vibration_isolation" ;
+    qualia:stratumL3 "crimson_clearcoat_carbon_fairing_display_glass" ;
+    qualia:stratumL4 "public_barrier_clearance_and_lighting_thermal" ;
+    qualia:stratumL5 "gallery_floor_anchor_and_interpretation_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_exhibit_lighting_and_pbr" .

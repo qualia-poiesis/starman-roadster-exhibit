@@ -3,7 +3,7 @@
     "binary_drift_detected": true,
     "cargo_pkg_version": "0.1.0",
     "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
-    "current_exe": "C:\\github\\synth\\target-prod\\debug\\synth-mcp.exe",
+    "current_exe": "<workspace>\synth\\target-prod\\debug\\synth-mcp.exe",
     "current_exe_sha256": "ef7e792b099b4e3a827d6e839bda9e27cbc5ceaf34ed0e2645d379c9cde0d048",
     "drift_advice": "synth.exe and synth-mcp.exe SHA-256 digests differ; copy synth.exe over synth-mcp.exe and reload MCP.",
     "enabled_features": [
@@ -106,7 +106,7 @@
   "handle_lifetime": "one source evaluation; only encoded resources in this receipt are durable",
   "hmc": {
     "bytes": 4845659,
-    "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02.hmc",
+    "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02.hmc",
     "sha256": "25b722a02165f5defe7ef04eb3f99ad6a737b349ca38d5fafbb38acbc5c5e4f0"
   },
   "inputs": [],
@@ -129,9 +129,9 @@
     "total_resource_bytes": 2147483648
   },
   "native_reviews": [
-    "C:\\github\\poiesis\\starman-roadster-exhibit\\previews\\review-receipt.json"
+    "<workspace>\poiesis\\orbital-roadster-exhibit\\previews\\review-receipt.json"
   ],
-  "presentation_path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02.html",
+  "presentation_path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02.html",
   "producer": {
     "id": "files",
     "version": "2"
@@ -139,8 +139,8 @@
   "quality_profile": "production16",
   "requested_reviews": [
     {
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02-review-0",
-      "resource": "starman-roadster-exhibit.10d",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02-review-0",
+      "resource": "orbital-roadster-exhibit.10d",
       "status": "pending"
     }
   ],
@@ -149,63 +149,63 @@
       "bytes": 99887,
       "key": "blueprint.svg",
       "kind": "svg",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\blueprint.svg",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\blueprint.svg",
       "sha256": "ed359e37a871ab449ec0f20e951caaf835495a38b0d7817475b1eec76e74284b"
     },
     {
       "bytes": 4005,
       "key": "spectral-slice.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\spectral-slice.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\spectral-slice.png",
       "sha256": "63d1e368d1e673a50fcb47e47d1146ad1e6aee15ed05488a245a550ff5d9df09"
     },
     {
       "bytes": 4205120,
-      "key": "starman-roadster-exhibit-field.emf",
+      "key": "orbital-roadster-exhibit-field.emf",
       "kind": "emf",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit-field.emf",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\orbital-roadster-exhibit-field.emf",
       "sha256": "8898a7b50ece4af41d5c00efa42cd9b55a0fa18f0807191d59989ca571e70e4e"
     },
     {
       "bytes": 277440,
-      "key": "starman-roadster-exhibit-pbr.10d",
+      "key": "orbital-roadster-exhibit-pbr.10d",
       "kind": "10d",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit-pbr.10d",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\orbital-roadster-exhibit-pbr.10d",
       "sha256": "845d9c5685a915d4d49c0af5772b1dcf9b957e5b915b1645f0bf2656ff43700a"
     },
     {
       "bytes": 58688,
-      "key": "starman-roadster-exhibit.10d",
+      "key": "orbital-roadster-exhibit.10d",
       "kind": "10d",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit.10d",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\orbital-roadster-exhibit.10d",
       "sha256": "6b133719f977578c215dc5d003466036163cb4adc42f2f342e8397230885fc4c"
     },
     {
       "bytes": 35748,
       "key": "surface-albedo.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-albedo.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\surface-albedo.png",
       "sha256": "6a159dd152dd06a2693b0e6af27a55018d6fcc8c759dd6297dc2237d2a0f1866"
     },
     {
       "bytes": 35866,
       "key": "surface-normal.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-normal.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\surface-normal.png",
       "sha256": "7371fca700f2f5c226c1bb36350afe951426a830a415488339a6baf7f9322313"
     },
     {
       "bytes": 15641,
       "key": "surface-orm.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\surface-orm.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\surface-orm.png",
       "sha256": "71fdfbda952b66e8a1426acf247107433203bd1f2eea57c2a5783b6a73b6d129"
     },
     {
       "bytes": 32903,
       "key": "turnaround.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\turnaround.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02\\turnaround.png",
       "sha256": "5704ec0d43fe8394fd31abba81103492eafeecc297226d977c13e65a494a5b60"
     }
   ],

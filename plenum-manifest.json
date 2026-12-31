@@ -1,9 +1,9 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/starman-roadster-exhibit",
-  "slug": "starman-roadster-exhibit",
-  "title": "Starman Roadster Exhibit",
+  "@id": "https://ns.civics.au/entities/orbital-roadster-exhibit",
+  "slug": "orbital-roadster-exhibit",
+  "title": "Orbital Roadster Exhibit",
   "source_repo": "poiesis",
   "asset_class": "prop_structure",
   "spatial_topology": {
@@ -30,7 +30,7 @@
     },
     "render_profiles": {
       "holo": {
-        "entry": "dist/starman-roadster-exhibit-pbr.10d",
+        "entry": "dist/orbital-roadster-exhibit-pbr.10d",
         "section": "HOLO:0x0306",
         "harmonic_order_max": 12
       },
@@ -47,7 +47,7 @@
         "screen_px_min": 24
       },
       "impostor": {
-        "entry": "dist/lods/starman-roadster-exhibit.impo",
+        "entry": "dist/lods/orbital-roadster-exhibit.impo",
         "oct_grid": [
           8,
           8
@@ -76,7 +76,7 @@
       "not_applicable_reason": null,
       "shadow_proxy": "dist/lods/lod2.10d",
       "sdf_gi_volume": {
-        "entry": "dist/starman-roadster-exhibit-pbr.10d",
+        "entry": "dist/orbital-roadster-exhibit-pbr.10d",
         "section": "HOLO:0x0306"
       }
     }
@@ -91,7 +91,7 @@
     },
     "surface_materials": [
       {
-        "tag": "ecopunk:Mat_prop_structure",
+        "tag": "civics:Mat_prop_structure",
         "traction": 0.7
       }
     ],
@@ -107,11 +107,7 @@
     }
   },
   "kinematics_animation": {
-    "rig": {
-      "section": "SKL2",
-      "joint_count": 3,
-      "root_joint_index": 0
-    },
+    "rig": null,
     "ik_targets": [],
     "secondary_motion": {
       "spring_chains": [],
@@ -132,7 +128,7 @@
         }
       }
     },
-    "not_applicable_reason": null
+    "not_applicable_reason": "Static rigid asset; SKL1/SKL2 stripped in W5-Poi-3."
   },
   "interactions_affordances": {
     "trigger_volumes": [
@@ -163,22 +159,22 @@
   },
   "sensory_spectral_acoustic": {
     "surface_optical": {
-      "albedo": "dist/starman-roadster-exhibit-albedo.png",
-      "normal": "dist/starman-roadster-exhibit-normal.png",
-      "orm": "dist/starman-roadster-exhibit-orm.png"
+      "albedo": "dist/orbital-roadster-exhibit-albedo.png",
+      "normal": "dist/orbital-roadster-exhibit-normal.png",
+      "orm": "dist/orbital-roadster-exhibit-orm.png"
     },
     "acoustic_profile": {
       "cues": [
         {
           "id": "cue.primary",
-          "entry": "dist/starman-roadster-exhibit-cue.qac",
+          "entry": "dist/orbital-roadster-exhibit-cue.qac",
           "loudness_db_1m": 62.0
         }
       ]
     },
     "non_visual_stimuli": {
-      "emf_entry": "dist/starman-roadster-exhibit-field.emf",
-      "m64_entry": "dist/starman-roadster-exhibit-material.m64"
+      "emf_entry": "dist/orbital-roadster-exhibit-field.emf",
+      "m64_entry": "dist/orbital-roadster-exhibit-material.m64"
     }
   },
   "persistence_provenance": {
@@ -204,5 +200,5 @@
       "inspection_lore_q42": "dist/artefact.q42"
     }
   },
-  "entity_iri": "https://qualia.poiesis.org/entities/starman-roadster-exhibit"
+  "entity_iri": "https://ns.civics.au/entities/orbital-roadster-exhibit"
 }

@@ -1,44 +1,76 @@
-@context:
-  qualia: "https://qualiadb.org/ontology#"
-  poiesis: "https://qualia.poiesis.org/ontology#"
-  dcterms: "http://purl.org/dc/terms/"
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/starman-roadster-exhibit"
-"@type": "poiesis:EngineeredArtefactTwin"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/orbital-roadster-exhibit
+'@type': poiesis:EngineeredArtefactTwin
+name: orbital-roadster-exhibit
+slug: orbital-roadster-exhibit
+title: Orbital Roadster Museum Exhibit
+domain: made_world
+asset_class: exhibit
 fiction: true
 export_ai_tools: true
-dcterms:title: "Starman Roadster Exhibit"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Orbital Roadster Museum Exhibit
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "structural_foundation_grade_and_material_continuum_m64"
-  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
-  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
-  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
-  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
-  L5: "community_grounds_circular_resource_and_socket_ecology"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+  L0: museum_plinth_floor_datum_m64
+  L1: static_rigid_adapter_plinth_and_roadster
+  L2: structural_load_path_and_vibration_isolation
+  L3: crimson_clearcoat_carbon_fairing_display_glass
+  L4: public_barrier_clearance_and_lighting_thermal
+  L5: gallery_floor_anchor_and_interpretation_sockets
+  L6_QuantumPhysics: principled_bsdf_exhibit_lighting_and_pbr
 artifacts:
-  hmc: "dist/starman-roadster-exhibit.hmc"
-  primary_10d: "dist/starman-roadster-exhibit-pbr.10d"
+  hmc: dist/orbital-roadster-exhibit.hmc
+  primary_10d: dist/orbital-roadster-exhibit-pbr.10d
   lods:
-    - "dist/lods/lod0.10d"
-    - "dist/lods/lod1.10d"
-    - "dist/lods/lod2.10d"
-  gtop_q42: "dist/starman-roadster-exhibit-gtop.q42"
-  index_q42: "dist/index.q42"
-  artefact_q42: "dist/artefact.q42"
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/orbital-roadster-exhibit-film-h5.10d
+  - dist/derivatives/orbital-roadster-exhibit-game-h4-slim.10d
+  - dist/derivatives/orbital-roadster-exhibit-cartoon.10d
+  gtop_cborld: dist/orbital-roadster-exhibit.gtop.cborld
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:b1ab0005fd3c52cda8dcaa16d3b701ee9b5fd9e564a45da3823feda25e55d21b"
-  pre_upgrade_sha256: "b1ab0005fd3c52cda8dcaa16d3b701ee9b5fd9e564a45da3823feda25e55d21b"
+  was_derived_from: urn:sha256:b1ab0005fd3c52cda8dcaa16d3b701ee9b5fd9e564a45da3823feda25e55d21b
+  pre_upgrade_sha256: b1ab0005fd3c52cda8dcaa16d3b701ee9b5fd9e564a45da3823feda25e55d21b
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -1.15
+  - 0.0
+  - -3.05
+  aabb_max_m:
+  - 1.15
+  - 1.94
+  - 3.05
+  coordinate_frame: right_handed_y_up_meters

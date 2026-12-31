@@ -1,7 +1,7 @@
-# Asset Upgrade & Publication Audit — `starman-roadster-exhibit`
+# Asset Upgrade & Publication Audit — `orbital-roadster-exhibit`
 
-- **Local Path:** `C:\github\poiesis\starman-roadster-exhibit`
-- **Target GitHub Repository:** `https://github.com/qualia-poiesis/starman-roadster-exhibit` (**NOT ON GITHUB**)
+- **Local Path:** `urn:local:sanitized-path
+- **Target GitHub Repository:** `https://github.com/qualia-poiesis/orbital-roadster-exhibit` (**NOT ON GITHUB**)
 - **Asset Family:** `cosmic_orbital_m0`
 - **Assigned Execution Batch:** **Wave 7 — M0 Cosmic, Space-Weather & Orbital Manifolds**
 - **Involves Human Beings (`selfhood.n3` / `agency.n3`):** `True`
@@ -14,19 +14,19 @@
 
 | Deliverable / Check | Present / Value | Notes |
 | :--- | :--- | :--- |
-| **`.hmc` Container (`QBDL` v1)** | `1` file(s) | `starman-roadster-exhibit.hmc` (`8.09 MiB`, `18` entries, valid=`True`) |
+| **`.hmc` Container (`QBDL` v1)** | `1` file(s) | `orbital-roadster-exhibit.hmc` (`8.09 MiB`, `18` entries, valid=`True`) |
 | **Streaming LODs (`dist/lods/*.10d`)** | `3` file(s) | Target: `lod0`, `lod1`, `lod2` (+ `rhizosphere` for flora) |
-| **Compiled `.q42` Vaults** | `artefact.q42, index.q42, starman-roadster-exhibit-gtop.q42` | Target: `index.q42` + `artefact.q42` |
+| **Compiled `.q42` Vaults** | `artefact.q42, index.q42, orbital-roadster-exhibit-gtop.q42` | Target: `index.q42` + `artefact.q42` |
 | **Matter `.m64` / Field `.emf` / Audio `.qac`** | `m64=1`, `emf=1`, `qac=0` | Bidirectionally coupled physical & spectral sidecars |
-| **VibeScript Recipe (`starman-roadster-exhibit.vibe`)** | `64` morphism calls (`22` distinct) | `actuation.vibe` present: `True` |
+| **VibeScript Recipe (`orbital-roadster-exhibit.vibe`)** | `64` morphism calls (`22` distinct) | `actuation.vibe` present: `True` |
 | **Git State** | `init=False`, `commits=0`, `dirty=0` | Remote: `UNSET` |
 
 ### Binary `.10d` Envelope Inspection
 
 | `.10d` File | Header | Verts / Tris | Metric AABB (`min` -> `max` m) | Diag (m) | `HOLO` `0x0306` | `MSTR` `0x0304` | `CBLD` `0x0305` | `MAT4` / `UV01` / `SKL` |
 | :--- | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| `starman-roadster-exhibit-pbr.10d` | `v2` | `2472` / `4800` | `[-1.0, -0.01, -5.38]` -> `[1.0, 1.62, 2.06]` | `7.8747` | `True` | `True` | `True` | `MAT=True, UV=True, SKL=SKL2, EONT=True` |
-| `starman-roadster-exhibit.10d` | `v2` | `2472` / `4800` | `[-1.0, -0.01, -5.38]` -> `[1.0, 1.62, 2.06]` | `7.8747` | `True` | `True` | `True` | `MAT=True, UV=True, SKL=SKL2, EONT=True` |
+| `orbital-roadster-exhibit-pbr.10d` | `v2` | `2472` / `4800` | `[-1.0, -0.01, -5.38]` -> `[1.0, 1.62, 2.06]` | `7.8747` | `True` | `True` | `True` | `MAT=True, UV=True, SKL=SKL2, EONT=True` |
+| `orbital-roadster-exhibit.10d` | `v2` | `2472` / `4800` | `[-1.0, -0.01, -5.38]` -> `[1.0, 1.62, 2.06]` | `7.8747` | `True` | `True` | `True` | `MAT=True, UV=True, SKL=SKL2, EONT=True` |
 
 ---
 
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `False` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`urn:local:sanitized-path)
 - **`bioportal-aero`** (*Adverse Event Reporting ontology*, tier `T3_BioPortalApiReady`, migrate OWL -> SHACL+N3)
 - **`artxscienceinternational-wikidata`** (*Wikidata entry for Art × Science International*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL)
 - **`dbpedia`** (*DBpedia*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)
@@ -105,7 +105,7 @@
 9. [ ] **[Author SHACL Shapes (`shapes.shacl.ttl`)]** Add closed-world SHACL validation shapes (`ontology/shapes.shacl.ttl`) enforcing QUDT bounds, BOM/organ completeness, and deontic constraints.
 10. [ ] **[QUDT Physical Quantities]** Annotate mass, dimensions, density, modulus, power, and flow rates with `http://qudt.org/schema/qudt/` units.
 11. [ ] **[Human-Being Ontology Grounding (`involvesHumanBeings: true`)]** Bind operator/occupant/steward affordances and safety/ergonomic clearances to `qualiaDB/core-ontologies/selfhood.n3`, `agency.n3`, and `qualia-agency.shacl.ttl`.
-12. [ ] **[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/starman-roadster-exhibit.git`, and push single clean post-upgrade commit.
+12. [ ] **[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/orbital-roadster-exhibit.git`, and push single clean post-upgrade commit.
 
 ## 5. Desirable / High-Grade Enhancements (`2` Items)
 

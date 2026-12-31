@@ -61,11 +61,11 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 58688,
-    "path": "\\\\?\\C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02\\starman-roadster-exhibit.10d",
+    "path": "\\/?/<workspace>/synth/production/orbital-roadster-exhibit-20261202-space02/orbital-roadster-exhibit.10d",
     "sha256": "6b133719f977578c215dc5d003466036163cb4adc42f2f342e8397230885fc4c"
   },
   "textures": {
-    "asset_key": "outputs/starman-roadster-exhibit.10d",
+    "asset_key": "outputs/orbital-roadster-exhibit.10d",
     "hmc_sha256": "25b722a02165f5defe7ef04eb3f99ad6a737b349ca38d5fafbb38acbc5c5e4f0",
     "requested": 0,
     "resident": 0

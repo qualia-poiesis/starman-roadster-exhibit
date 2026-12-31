@@ -1,7 +1,7 @@
 {
   "schema": "synth.output-verification/v1",
-  "target_dir": "C:\\github\\synth\\production\\starman-roadster-exhibit-20261202-space02",
-  "export_dir": "starman-roadster-exhibit-20261202-space02",
+  "target_dir": "<workspace>\synth\\production\\orbital-roadster-exhibit-20261202-space02",
+  "export_dir": "orbital-roadster-exhibit-20261202-space02",
   "quality_profile": "production16",
   "domain": "made_world",
   "fiction": true,
@@ -25,14 +25,14 @@
     },
     {
       "format": "emf",
-      "target": "starman-roadster-exhibit-field.emf",
+      "target": "orbital-roadster-exhibit-field.emf",
       "status": "pass",
       "runtime_profile": "electromagnetics-q42emf64",
       "metrics": { "bytes": 4205120 }
     },
     {
       "format": "10d",
-      "target": "starman-roadster-exhibit-pbr.10d",
+      "target": "orbital-roadster-exhibit-pbr.10d",
       "status": "pass",
       "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
       "metrics": {
@@ -44,7 +44,7 @@
     },
     {
       "format": "10d",
-      "target": "starman-roadster-exhibit.10d",
+      "target": "orbital-roadster-exhibit.10d",
       "status": "pass",
       "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
       "metrics": {

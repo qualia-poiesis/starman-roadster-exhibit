@@ -1,0 +1,28 @@
+@prefix charter: <https://ns.civics.au/charter#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ns.civics.au/entities/orbital-roadster-exhibit> a charter:CustodianshipRecord ;
+    rdfs:label "Orbital Roadster Museum Exhibit" ;
+    dct:title "Orbital Roadster Museum Exhibit" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    charter:policyId "PC-PAYDOWN-1.0" ;
+    charter:agreementBasis "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)" ;
+    charter:humanRightsGovernance "Protects human rights, human dignity, human agency, and the moral and material interests of the natural person author." ;
+    charter:freeForNaturalPersons true ;
+    charter:perpetualFeesProhibited true ;
+    charter:nonViolent true ;
+    charter:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    odrl:permission <https://ns.civics.au/entities/orbital-roadster-exhibit#perm-natural-person-use> ;
+    odrl:duty <https://ns.civics.au/entities/orbital-roadster-exhibit#duty-attribution> .
+
+<https://ns.civics.au/entities/orbital-roadster-exhibit#perm-natural-person-use> a odrl:Permission ;
+    odrl:action odrl:use ;
+    rdfs:comment "No-charge access and study for natural persons under Permissive Commons terms." .
+
+<https://ns.civics.au/entities/orbital-roadster-exhibit#duty-attribution> a odrl:Duty ;
+    odrl:action odrl:attribute ;
+    rdfs:comment "Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0." .

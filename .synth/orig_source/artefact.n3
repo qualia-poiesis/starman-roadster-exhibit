@@ -1,4 +1,4 @@
-# Starman Roadster exhibit — heliocentric made-world homage (convertible, IVA dummy, stage remnant).
+# Orbital Roadster exhibit — heliocentric made-world homage (convertible, IVA dummy, stage remnant).
 # Work-Packet: SPACE-02
 # Protecting the moral and material interests of the author (UDHR Article 27(2) / ICESCR Article 15(1)(c)).
 # Origin remains approximate until SPACE-05 packs Horizons for JPL -143205.
@@ -13,13 +13,13 @@
 @prefix made: <urn:qualia:made:> .
 @prefix q42:  <urn:qualia:ontology:> .
 @prefix ocs:  <https://webizen.au/ontology/ocs#> .
-@prefix design: <urn:qualia:design:starman-roadster-exhibit:> .
-@prefix part: <urn:qualia:design:starman-roadster-exhibit:part:> .
+@prefix design: <urn:qualia:design:orbital-roadster-exhibit:> .
+@prefix part: <urn:qualia:design:orbital-roadster-exhibit:part:> .
 
 design:rev1 a made:Artefact , made:HistoricalExhibit , dcat:Dataset ;
-    rdfs:label "Starman Roadster exhibit"@en ;
-    dct:title "Starman Roadster exhibit — cherry-red convertible homage, generic IVA dummy, simplified second-stage remnant"@en ;
-    dct:identifier <urn:qualia:design:starman-roadster-exhibit:rev1> , <did:q42:design:starman_roadster_exhibit> ;
+    rdfs:label "Orbital Roadster exhibit"@en ;
+    dct:title "Orbital Roadster exhibit — cherry-red convertible homage, generic IVA dummy, simplified second-stage remnant"@en ;
+    dct:identifier <urn:qualia:design:orbital-roadster-exhibit:rev1> , <did:q42:design:starman_roadster_exhibit> ;
     odrl:hasPolicy "PermissiveCommons" ;
     q42:inalienableMoralRights "true"^^xsd:boolean ;
     q42:embodimentFormat "holographic-10d-v2" ;
@@ -30,9 +30,9 @@ design:rev1 a made:Artefact , made:HistoricalExhibit , dcat:Dataset ;
     made:heightM "1.32"^^xsd:decimal ;
     made:curbMassKg "1235.0"^^xsd:decimal ;
     made:exhibitSpanM "7.38"^^xsd:decimal ;
-    ocs:depicts <did:q42:cosmos:starman-roadster> ;
+    ocs:depicts <did:q42:cosmos:orbital-roadster-roadster> ;
     ocs:parentFrame <did:q42:cosmos:sun> ;
-    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:orbital-roadster-roadster" ;
     ocs:scaleRegime "HeliocentricIcrf" ;
     ocs:jplTargetId "-143205" ;
     ocs:epochTdb "2026-11-16T00:00:00Z" ;
