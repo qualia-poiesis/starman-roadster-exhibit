@@ -2,22 +2,22 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      1.149999976158142,
-      1.940000057220459,
-      2.25
+      1.3200000524520874,
+      1.6819000244140625,
+      2.4600000381469727
     ],
     "bounds_min": [
-      -1.149999976158142,
+      -1.3200000524520874,
       0.0,
-      -3.8499999046325684
+      -4.480000019073486
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 9.597846031188965,
+    "camera_distance": 10.743003845214844,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.9700000286102295,
-      -0.7999999523162842
+      0.8409500122070312,
+      -1.0099999904632568
     ],
     "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
@@ -44,7 +44,7 @@
     },
     "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 9.597846031188965,
+    "requested_camera_distance": 10.743003845214844,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,73 +52,73 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 5624,
-    "vertex_count": 2848,
+    "triangle_count": 8848,
+    "vertex_count": 4706,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 129792,
-    "path": "\\\\?\\C:\\github\\poiesis\\orbital-roadster-exhibit\\dist\\orbital-roadster-exhibit.10d",
-    "sha256": "2c273aa1f460d8944458323065bc9dce926f7539704f5af57d0dfebe2f7485fa"
+    "bytes": 286016,
+    "path": "orbital-roadster-exhibit/dist/orbital-roadster-exhibit.10d",
+    "sha256": "f65e82bc1a8282979a28ce45d6dee9a0b3af97660ff4f762f07f51aa7ba63641"
   },
   "textures": {
     "asset_key": "outputs/orbital-roadster-exhibit.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\orbital-roadster-exhibit\\dist\\orbital-roadster-exhibit.hmc",
-    "hmc_sha256": "257b0aa308140da50b4c7fc59fa2a89c98c6dcd25d4d1450581c6fba2548ada3",
+    "hmc_path": "orbital-roadster-exhibit/dist/orbital-roadster-exhibit.hmc",
+    "hmc_sha256": "34fa178a4ae85b6029f7e605e121ff01074f977c1934c9a5f526708cb03b7d3c",
     "requested": 0,
     "resident": 0
   },
   "views": [
     {
-      "bytes": 698459,
-      "camera_distance_applied": 9.597846031188965,
-      "camera_distance_requested": 9.597846031188965,
+      "bytes": 713360,
+      "camera_distance_applied": 10.743003845214844,
+      "camera_distance_requested": 10.743003845214844,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.9700000286102295,
-        -0.7999999523162842
+        0.8409500122070312,
+        -1.0099999904632568
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 768,
-      "sha256": "e8192e75c1ef28342c6c788e81bdb8a7759fc0470992348acc94629f30a31ea7",
+      "sha256": "ea9b7fc255274049b7b3936d868fdc1b3691b6c4b4cff73d989118e6eaf453a6",
       "width": 768
     },
     {
-      "bytes": 685916,
-      "camera_distance_applied": 9.597846031188965,
-      "camera_distance_requested": 9.597846031188965,
+      "bytes": 692948,
+      "camera_distance_applied": 10.743003845214844,
+      "camera_distance_requested": 10.743003845214844,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.9700000286102295,
-        -0.7999999523162842
+        0.8409500122070312,
+        -1.0099999904632568
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 768,
-      "sha256": "a176de1f0649e1daa51b19434e90bc4953c9f5c18dca1e8d74b54b2baee2479c",
+      "sha256": "b76669261ad93a9c1225ee3e74fc15e2a9f49193ed0a48df2ee0e13361ff6214",
       "width": 768
     },
     {
-      "bytes": 678562,
-      "camera_distance_applied": 9.597846031188965,
-      "camera_distance_requested": 9.597846031188965,
+      "bytes": 679226,
+      "camera_distance_applied": 10.743003845214844,
+      "camera_distance_requested": 10.743003845214844,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.9700000286102295,
-        -0.7999999523162842
+        0.8409500122070312,
+        -1.0099999904632568
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 768,
-      "sha256": "7896ebdaca07004b5f0ee5b7d0fc6473621af15a36cf986f60a66e7d84e3ef25",
+      "sha256": "8bba24dfe648485ef76a00932ba69dd64c68133eb6c9bd849936cf0f4cc07e39",
       "width": 768
     }
   ]
